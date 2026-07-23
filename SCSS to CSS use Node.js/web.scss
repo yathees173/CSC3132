@@ -1,0 +1,33 @@
+$main-color: rgba(44, 195, 229, 0.815);
+$green: rgb(61, 214, 77);
+$light-gray: rgba(228, 216, 216, 0.799);
+$text_color: white;
+
+.box1 {
+    background-color: $green;
+    color: $text_color;
+    padding-top: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    height: 100px;
+}
+
+.box2 {
+    background-color: black;
+    color: $text_color;
+    text-align: center;
+    
+    a {
+        color: $text_color;
+        text-decoration: none;
+        gap: 10px;
+    }
+}
+
+.box3 {
+    text-align: left;
+    background-color: $light-gray;
+    border: 1px solid black;
+    border-radius: 5px;
+    color: black;
+}

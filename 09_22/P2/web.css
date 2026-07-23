@@ -1,0 +1,27 @@
+.box1 {
+  background-color: rgb(61, 214, 77);
+  color: white;
+  padding-top: 10px;
+  font-family: Arial, Helvetica, sans-serif;
+  text-align: center;
+  height: 100px;
+}
+
+.box2 {
+  background-color: black;
+  color: white;
+  text-align: center;
+}
+.box2 a {
+  color: white;
+  text-decoration: none;
+  gap: 10px;
+}
+
+.box3 {
+  text-align: left;
+  background-color: rgba(228, 216, 216, 0.799);
+  border: 1px solid black;
+  border-radius: 5px;
+  color: black;
+}/*# sourceMappingURL=web.css.map */

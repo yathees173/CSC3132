@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Forms</title>
+</head>
+
+<body>
+    <p>Numeric restriction will apply in the input field</p>
+    <form action="action_page.php">
+        Quantity(between 1 and 5)
+        <input type="number" name="Quantity" min="1" max="5">
+        <input type="submit">
+    </form>
+
+    <form action="action_page.php">
+        Quantity:
+        <input type="number" name="Quantity" min="0" max="100" step="10" value="30">
+        <input type="submit">
+    </form>
+
+    <br><br>
+    <hr>
+
+    <form action="/action_page.php">
+        <label for="fname">First name:</label><br>
+
+        <input type="text" id="fname" name="fname" value="John"><br>
+        <label for="lname">Last name:</label><br>
+        <input type="text" id="lname" name="lname" value="Doe"><br>
+        <label for="gmail">Gmail:</label><br>
+        <input type="email" id="mail" name="mail" placeholder="abc@gmail.com"><br>
+        <label for="age">Age:</label><br>
+        <input type="number" id="age" name="age" value="21" readonly><br>
+        <label for="nic">NIC No:</label><br>
+        <input type="text" id="nic" name="nic" required><br><br>
+        <input type="submit" value="Submit">
+    </form>
+
+    <br><br>
+    <hr>
+
+    <h3>Input types</h3>
+    <form>
+        <input type="button" value="Click"><br>
+        <input type="checkbox" value="1"><br>
+        <input type="color" value="#00ff00"><br>
+        <input type="date"><br>
+        <input type="datetime-local"><br>
+        <input type="email"><br>
+        <input type="file"><br>
+        <input type="hidden"><br>
+        <input type="image"><br>
+        <input type="month"><br>
+        <input type="number"><br>
+        <input type="password"><br>
+        <input type="radio"><br>
+        <input type="range"><br>
+        <input type="reset"><br>
+        <input type="search"><br>
+        <input type="submit"><br>
+        <input type="tel"><br>
+        <input type="text"><br>
+        <input type="time"><br>
+        <input type="url"><br>
+        <input type="week"><br>
+    </form>
+
+    <br><br>
+    <hr>
+
+    <h2>The select Element</h2>
+    <p>The select element defines a drop-down list:</p>
+    <form action="/action_page.php">
+        <label for="cars">Choose a car:</label>
+        <select id="cars" name="cars">
+            <option value="volvo">Volvo</option>
+            <option value="fiat">Fiat</option>
+            <option value="audi">Audi</option>
+        </select><br>
+        <input type="submit">
+    </form>
+
+    <br><br>
+    <hr>
+
+    <form>
+        <fieldset>
+            <legend>Personal Info</legend>
+            Name: <input type="text"><br>
+            Email: <input type="text"><br>
+            Date of birth: <input type="date">
+        </fieldset>
+    </form>
+</body>
+
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <form>
+        <label for="first_name">First Name : </label>
+        <input type="text" id="first_name"><br>
+        <label for="last_name">Last Name : </label>
+        <input type="text" id="last_name"><br>
+        <label for="address">Address : </label>
+        <input type="text" id="address"><br>
+        <label for="sex">Gender : </label>
+        <input type="radio" id="sex">Male
+        <input type="radio" id="sex">Female<br>
+        <label for="email">Gmail : </label>
+        <input type="email" id="email"><br>
+        <label for="hob">Hobbies : </label>
+        <input type="checkbox" id="hob">Reading
+        <input type="checkbox" id="hob">Playing
+        <input type="checkbox" id="hob">Gardening
+        <input type="checkbox" id="hob">Watching TV<br>
+        <input type="button" value="click" onclick="printform()">
+    </form>
+
+    <script>
+        function printForm() {
+            const firstName = document.getElementById("first_name").value;
+            const lastName = document.getElementById("last_name").value;
+            const address = document.getElementById("address").value;
+            const email = document.getElementById("email").value;
+
+        
+            const output = `
+    First Name: ${firstName}
+    Last Name: ${lastName}
+    Address: ${address}
+    Gender: ${selectedGender}
+    Email: ${email}
+    Hobbies: ${selectedHobbies}
+  `;
+
+    
+    </script>
+</body>
+
+</html>

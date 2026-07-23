@@ -1,0 +1,176 @@
+body {
+  margin: 0;
+  background-color: #fff8f0;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #daa892;
+  padding: 15px 30px;
+  
+}
+
+.header img {
+   height: 200px;
+}
+
+.header h1{
+  font-size: 60px;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  color: white;
+}
+
+.header a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: #e8e4e2;
+  font-weight: bold;
+  font-size: 30px;
+  background-color: #8a411d;
+  padding: 5px 10px;
+  border: 2px solid wheat;
+  cursor: pointer;
+}
+
+.hero {
+  background: url('hero.png');
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 350px;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: rgb(0, 0, 0);
+}
+
+.hero h1 {
+  font-size: 5em;
+  margin: 0;
+  padding-top: 30px;
+}
+
+.hero p {
+  font-size: 2em;
+}
+
+.hero button {
+  padding: 10px 20px;
+  background-color: #ffdd31;
+  border:2px solid #f0eded;
+  border-radius: 5px;
+  font-size: 1.5em;
+  cursor: pointer;
+}
+
+.featured {
+  padding: 10px 10px;
+  text-align: center;
+  background-color: #ca774d;
+  font-size: 2em;
+}
+
+.featured h3{
+  font-size: 1em;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  font-weight: bold;
+}
+
+.featured p{
+  font-size: 0.5em;
+  justify-content: center;
+}
+
+.cake-grid {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.cake-box {
+  background-color: #efe8c7;
+  padding: 15px;
+  border-radius: 10px;
+  width: 350px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.cake-box img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.gallery {
+  padding: 10px 10px;
+  text-align: center;
+  background-color: #e99c75;
+  font-size: 2em;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin: 5%;
+}
+
+.gallery-item {
+  background-color: #cf9f5f;
+  padding: 10px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.gallery-item img {
+  width: 80%%;
+  border-radius: 15px;
+  border: 3px solid rgb(74, 75, 72);
+}
+
+.gallery-item p {
+  margin-top: 0.3em;
+  font-weight: bold;
+}
+
+.contact {
+  padding: 5px 5px;
+  font-size: 2em;
+  text-align: center;
+  background-color: #a88f61;
+}
+
+form {
+  max-width: 500px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+input,textarea {
+  padding: 10px;
+  border: 3px solid #0e0e0e;
+  border-radius: 5px;
+}
+
+.contact button {
+  padding: 10px;
+  background-color: #baa036;
+  border-radius: 15px;
+  width: 50%;
+  margin-left: 20%;
+  font-size: 1em;
+  cursor: pointer;
+}
+
+
+.footer {
+  background-color: black;
+  text-align: center;
+  padding: 20px;
+  font-size: 20px;
+  color: white;
+}
+

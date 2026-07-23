@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Hotel Booking Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg">
+    <div class="box2">
+        <a href="main.html"><button type="button" class="btn">Home</button></a>
+        <a href="place.html"><button type="button" class="btn">Famous Place</button></a>
+        <a href="booking.html"><button type="button" class="btn">Hotel Booking</button></a>
+        <a href="gallery.html"><button type="button" class="btn">Gallery</button></a>
+    </div>
+
+    <form action="#" method="post" class="form">
+        <h2>Hotel Booking Form</h2>
+        <table>
+            <tr>
+                <td><label for="name">Full Name :</label></td>
+                <td><input type="text" id="name" name="name" required></td>
+            </tr>
+            <tr>
+                <td> <label for="email">Email :</label></td>
+                <td><input type="email" id="email" name="email" required></td>
+            </tr>
+            <tr>
+                <td><label for="phone">Phone Number :</label></td>
+                <td><input type="tel" id="phone" name="phone" required><br></td>
+            </tr>
+            <tr>
+                <td><label for="checkin">Check-In Date :</label></td>
+                <td><input type="date" id="checkin" name="checkin" required></td>
+            </tr>
+            <tr>
+                <td><label for="checkout">Check-Out Date :</label></td>
+                <td><input type="date" id="checkout" name="checkout" required></td>
+            </tr>
+            <tr>
+                <td><label for="room">Room Type :</label></td>
+                <td>
+                    <select id="room" name="room" required>
+                        <option value="">Select a room</option>
+                        <option value="single">Single</option>
+                        <option value="double">Double</option>
+                        <option value="suite">Suite</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td> <label for="message">Special Requests :</label></td>
+                <td><textarea id="message" name="message" rows="4" placeholder="Any special requests?"></textarea></td>
+            </tr>
+            <tr>
+                <td colspan="2"> <button class="btn" type="submit">Book Now</button></td>
+            </tr>
+        </table>
+</form>
+
+
+</body>
+
+</html>

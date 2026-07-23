@@ -1,0 +1,99 @@
+.bg {
+  background-image: url("bg.jpeg");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+.btn {
+  background-color: rgb(211, 95, 95);
+  color: white;
+  padding: 12px 24px;
+  font-family: inherit;
+  font-size: 30px;
+  text-align: center;
+  border: none;
+  border-radius: 6px;
+  line-height: 1;
+}
+
+.h1 {
+  text-align: center;
+  color: white;
+  font-size: 300px;
+  padding-top: 100px;
+}
+
+.p {
+  text-align: center;
+  color: white;
+  font-size: 30px;
+  padding: 5% 20%;
+}
+
+.box2 {
+  text-align: center;
+  color: black;
+  font-size: large;
+}
+
+.form {
+  background-color: rgb(191, 185, 185);
+  font-size: 30px;
+  padding: 20px;
+  border-radius: 20px;
+  max-width: 80%;
+  margin: auto;
+}
+
+.container {
+  display: flex;
+  gap: 5px;
+}
+
+.frame {
+  background-color: rgb(245, 202, 202);
+  font-size: 30px;
+  padding: 20px;
+  border-radius: 20px;
+  margin: auto;
+}
+
+.frame img {
+  max-width: 100%;
+}
+
+.frame h4 {
+  text-align: center;
+}
+
+.frame p {
+  text-align: left;
+  font-size: 20px;
+}
+
+.label {
+  display: block;
+  margin: auto;
+  display: flex;
+  max-height: 200px;
+}
+
+.input,
+select,
+textarea {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border: 5px solid #ccc;
+  border-radius: 4px;
+}
+
+.footer {
+  background-color: black;
+  color: white;
+  font-size: 25px;
+  text-align: center;
+  padding: 5px;
+}/*# sourceMappingURL=style.css.map */

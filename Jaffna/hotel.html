@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jaffna Hotel Booking</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-custom fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">JAFFNA DISTRICT</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="heritage.html">Heritage</a></li>
+                    <li class="nav-item"><a class="nav-link" href="hotel.html">Hotel Booking</a></li>
+                    <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="main-content d-flex align-items-center flex-grow-1">
+        <div class="container">
+            <h2 class="text-center text-white mb-4" style="text-shadow: 1px 1px 3px #000;">Book Your Accommodation</h2>
+            <div class="booking-form-box">
+                <form>
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <label for="firstName">First Name</label>
+                            <input type="text" id="firstName" class="form-control" required>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <label for="lastName">Last Name</label>
+                            <input type="text" id="lastName" class="form-control" required>
+                        </div>
+                    </div>
+                    
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <label for="dateArrival">Date of Arrival</label>
+                            <input type="date" id="dateArrival" class="form-control" required>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <label for="dateDeparture">Date of Departure</label>
+                            <input type="date" id="dateDeparture" class="form-control" required>
+                        </div>
+                    </div>
+                    
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <label for="numGuests">Number of Guests</label>
+                            <input type="number" id="numGuests" class="form-control" min="1" required>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <label for="roomType">Room Preference</label>
+                            <select id="roomType" class="form-select">
+                                <option>Single</option>
+                                <option>Double</option>
+                                <option>Family Suite</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <div class="mb-4">
+                        <label for="emailId">Email Address</label>
+                        <input type="email" id="emailId" class="form-control" required>
+                    </div>
+
+                    <div class="text-center">
+                        <button type="submit" class="btn btn-primary btn-lg w-75">SUBMIT BOOKING</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+<footer class="text-center mt-auto">
+        <div class="container">
+            <p class="mb-0">© 2025 www.jaffna.com | Developed by Yathees</p>
+        </div>
+</footer>
+</html>

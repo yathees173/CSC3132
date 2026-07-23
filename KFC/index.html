@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>KFC – Order Online</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Top bar -->
+  <nav class="topbar">
+    <div class="container">
+      <div class="brand">
+        <!-- Use text instead of the trademarked logo -->
+        <span class="brand-mark">KFC</span>
+        <span class="brand-sub">Inspired</span>
+      </div>
+      <div class="actions">
+        <button class="btn ghost" id="pickupBtn">Pickup</button>
+        <button class="btn ghost" id="deliveryBtn">Delivery</button>
+        <button class="btn outline" id="signInBtn">Sign in</button>
+        <button class="btn primary" id="startOrderBtn">Start order</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <h1>Hand‑breaded. Freshly prepared. Finger lickin’ good.</h1>
+      <p>Craving crispy chicken, zingers, and more? Order now for fast delivery or pickup.</p>
+      <div class="hero-cta">
+        <button class="btn primary" onclick="scrollToSection('menu')">Order now</button>
+        <button class="btn outline" onclick="scrollToSection('promos')">View promotions</button>
+      </div>
+    </div>
+    <img class="hero-image" src="images/hero.png" alt="KFC Inspired hero" />
+  </header>
+
+  <!-- Menu grid -->
+  <section id="menu" class="section container">
+    <div class="section-head">
+      <h2>Popular items</h2>
+      <div class="filters">
+        <button class="chip active">All</button>
+        <button class="chip">Chicken</button>
+        <button class="chip">Burgers</button>
+        <button class="chip">Sides</button>
+        <button class="chip">Drinks</button>
+      </div>
+    </div>
+
+    <div class="grid">
+      <article class="card">
+        <img src="images/hot_crispy.jpg" alt="Hot & Crispy Bucket" />
+        <div class="card-body">
+          <h3>Hot & Crispy Bucket</h3>
+          <p>Classic crispy chicken pieces, perfect for sharing.</p>
+          <div class="price-row">
+            <span class="price">$12.99</span>
+            <button class="btn add" onclick="addToCart('Hot & Crispy Bucket', 12.99)">Add</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <img src="images/zinger_burger.jpg" alt="Zinger Burger" />
+        <div class="card-body">
+          <h3>Zinger Burger</h3>
+          <p>Spicy chicken fillet with creamy mayo and fresh lettuce.</p>
+          <div class="price-row">
+            <span class="price">$5.99</span>
+            <button class="btn add" onclick="addToCart('Zinger Burger', 5.99)">Add</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <img src="images/french fries.jpg" alt="French Fries" />
+        <div class="card-body">
+          <h3>French Fries</h3>
+          <p>Golden, crispy fries with signature seasoning.</p>
+          <div class="price-row">
+            <span class="price">$2.49</span>
+            <button class="btn add" onclick="addToCart('French Fries', 2.49)">Add</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <img src="images/soft drink.jpg" alt="Soft Drink" />
+        <div class="card-body">
+          <h3>Soft Drink</h3>
+          <p>Chilled refreshment to complete your meal.</p>
+          <div class="price-row">
+            <span class="price">$1.79</span>
+            <button class="btn add" onclick="addToCart('Soft Drink', 1.79)">Add</button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Promotions -->
+  <section id="promos" class="section promo">
+    <div class="container">
+      <h2>Promotions</h2>
+      <div class="promo-banner">
+        <div class="promo-content">
+          <h3>Holiday combo</h3>
+          <p>Bucket, drumlets, and a 1.5L drink — perfect for the season.</p>
+          <button class="btn primary" onclick="scrollToSection('menu')">Add to bucket</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cart drawer -->
+  <aside id="cartDrawer" class="cart">
+    <div class="cart-header">
+      <h3>Your cart</h3>
+      <button class="icon-btn" onclick="toggleCart(false)" aria-label="Close cart">×</button>
+    </div>
+    <ul id="cartItems" class="cart-list"></ul>
+    <div class="cart-footer">
+      <div class="cart-total">
+        <span>Total</span>
+        <strong id="cartTotal">$0.00</strong>
+      </div>
+      <button class="btn primary" onclick="checkout()">Checkout</button>
+      <button class="btn ghost" onclick="clearCart()">Clear</button>
+    </div>
+  </aside>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <h4>About</h4>
+        <ul>
+          <li><a href="#">About us</a></li>
+          <li><a href="#">Feedback</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Order</h4>
+        <ul>
+          <li><a href="#">Menu</a></li>
+          <li><a href="#">Promotions</a></li>
+          <li><a href="#">Delivery & pickup</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Policy</h4>
+        <ul>
+          <li><a href="#">Terms & conditions</a></li>
+          <li><a href="#">Privacy policy</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>My account</h4>
+        <ul>
+          <li><a href="#">Sign in</a></li>
+          <li><a href="#">Register</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 KFC Inspired. Developed by Yathees</p>
+    </div>
+  </footer>
+
+  <button id="cartFab" class="fab" onclick="toggleCart(true)" aria-label="Open cart">🛒</button>
+
+  <script src="script.js"></script>
+</body>
+</html>

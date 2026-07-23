@@ -2,19 +2,17 @@
 # 🌐 Web Development Lab Sessions
 
 This repository contains web development **lab exercises, sample websites, and PHP applications** created for learning and practical work.
-
 It includes front-end activities using HTML, CSS, and JavaScript, together with server-side development using PHP and MySQL.
 
 ## 📂 Repository Contents
 
-- Book Store website
-- Galle website
-- JavaScript samples
-- KFC sample website
-- PHP lab exercises
-- Student Registration system
-- General web development lab sessions
-- Other sample web pages
+* Web development lab exercises
+* Sample websites
+* JavaScript practice files
+* PHP and MySQL applications
+* Student projects
+* Other web development examples
+
 
 ## 🛠️ Technologies Used
 
@@ -82,7 +80,4 @@ The purpose of this repository is to practise front-end and back-end web develop
 
 ## 📝 Note
 
-Some folders are independent practical activities. Open the required folder and follow its file structure or instructions before running it.
-
-```
-```
+Some folders are independent practical activities.

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Online Student Registration</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Banner -->
+  <header class="banner">
+    <img src="banner.jpg" alt="Banner">
+    <h1>Online Student Registration</h1>
+  </header>
+
+  <!-- Registration Form -->
+  <section class="form-section">
+    <form id="registrationForm" action="save_registration.php" method="POST">
+      <label for="full_name">Full Name</label>
+      <input type="text" name="full_name" id="full_name" required>
+
+      <label for="email">Email</label>
+      <input type="email" name="email" id="email" required>
+
+      <label for="course">Course</label>
+      <input type="text" name="course" id="course" required>
+
+      <button type="submit">Register</button>
+      <button type="reset" class="clear-btn">Clear</button>
+    </form>
+    <p class="link"><a href="view_registrations.php">View Registered Students</a></p>
+  </section>
+
+  <script>
+    document.getElementById('registrationForm').addEventListener('submit', function(e) {
+      const fullName = document.getElementById('full_name').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const course = document.getElementById('course').value.trim();
+
+      if (!fullName || !email || !course) {
+        e.preventDefault();
+        alert("All fields are required.");
+      } else {
+        alert("Registration submitted.");
+      }
+    });
+  </script>
+</body>
+</html>

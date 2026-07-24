@@ -45,6 +45,8 @@ $result = mysqli_query($conn, $sql);
       <p>No students registered yet.</p>
     <?php endif; ?>
   </div>
+  <br>
+  <button onclick="window.location.href='index.html'">Back</button>
 </body>
 </html>
 <?php mysqli_close($conn); ?>
